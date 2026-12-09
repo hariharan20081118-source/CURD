@@ -17,12 +17,9 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 9. Design the HTML page with separate forms/buttons for Add, View, Update, and Delete operations.
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
-## PROGRAM
-
-
-
 ## OUTPUT
 
+<img width="1600" height="900" alt="web3" src="https://github.com/user-attachments/assets/3fcd4bbd-2508-4a9d-ab7b-d644efd6e020" />
 
 
 ## RESULT
